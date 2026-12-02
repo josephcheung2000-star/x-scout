@@ -16,7 +16,7 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaInMemoryUpload
 
-FOLDER = os.environ.get("XS_FOLDER", "11yC1KUtWZTUYoZIEuU_AoT8bFhomq6qo")   # Drive "X-scout" (info@)
+FOLDER = os.environ.get("XS_FOLDER", "19cF8ad219vAYlzcsroaUn8Ztzb8U2ZNV")   # Drive "X-scout" (josephcheung2000@gmail.com, since 2026-11-30)
 JST = datetime.timezone(datetime.timedelta(hours=9))
 SLOT_HOURS = [2, 5, 8, 11, 14, 17, 20, 23]            # Claude runs at HH:45 JST
 PREP_WINDOW = (3, 45)                                  # prep between 45 and 3 minutes before the slot

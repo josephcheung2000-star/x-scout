@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 
 HOME = os.path.expanduser("~")
 BASE = os.path.join(HOME, "x-scout")
-FOLDER = "11yC1KUtWZTUYoZIEuU_AoT8bFhomq6qo"
+FOLDER = "19cF8ad219vAYlzcsroaUn8Ztzb8U2ZNV"
 GWSP = os.path.join(HOME, "bin", "gwsp")
 TAB = {"following": "Following", "for-you": "For you", "watchlist": "watchlist"}
 
